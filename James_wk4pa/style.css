@@ -1,0 +1,28 @@
+/*Zion James:
+Assignment: 4.5 Perfromance Assessment
+/* Table layout */ 
+table { 
+    border-collapse: collapse; 
+} 
+ 
+/*formatting */ 
+th, td { 
+    border: 1px solid black; 
+    padding: 16px; 
+    text-align: center; 
+} 
+ 
+/* Light blue table header */ 
+th { 
+    background-color: skyblue; 
+    font-size: 18px; 
+} 
+ 
+/* Alternating row colors */ 
+tr:nth-child(even) { 
+    background-color: #f2f2f2; 
+} 
+ 
+tr:nth-child(odd) { 
+    background-color: lightgray; 
+} 
